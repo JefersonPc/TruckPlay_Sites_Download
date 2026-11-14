@@ -1,52 +1,95 @@
-# 📜 TruckPlay Desktop — Arquivos de Licença e Documentação do Instalador (v2.6.0)
+<div align="center">
 
-> **Diretório Oficial de Documentação para o Instalador Inno Setup**  
-> Desenvolvido por **JefersonPc** | Versão Atual: **2.6.0**
+# 🚛 TruckPlay Desktop — Documentação & Licenças do Instalador
+### *A mais completa Central Multimídia CarPlay e Copiloto AI para Euro Truck Simulator 2 e American Truck Simulator*
 
-Este diretório contém os arquivos de texto (`.txt`) oficiais utilizados pelo assistente de compilação do **Inno Setup** para gerar o instalador executável oficial (`TruckPlay-Setup.exe`).
+[![Version](https://img.shields.io/badge/Versão-2.6.0-00d2ff.svg?style=for-the-badge&logo=tauri&logoColor=white)](https://truckplay.com.br)
+[![Platform](https://img.shields.io/badge/Plataforma-Windows_10_%7C_11_(64--bit)-0078d7.svg?style=for-the-badge&logo=windows&logoColor=white)](https://truckplay.com.br)
+[![Simulator](https://img.shields.io/badge/Simuladores-ETS2_%26_ATS-ff6b00.svg?style=for-the-badge&logo=steam&logoColor=white)](https://truckplay.com.br)
+[![Inno Setup](https://img.shields.io/badge/Inno_Setup-Pronto_p%2F_Build-2ea44f.svg?style=for-the-badge)](https://jrsoftware.org/isinfo.php)
+[![License](https://img.shields.io/badge/Licença-EULA_Oficial-f59e0b.svg?style=for-the-badge)](./LICENSE.txt)
+
+<p align="center">
+  <a href="#-arquivos-de-documentação-do-inno-setup">Documentação</a> •
+  <a href="#-resumo-dos-planos-e-acessos">Planos & Acessos</a> •
+  <a href="#-configuração-no-inno-setup-iss">Configuração Inno Setup</a> •
+  <a href="#-destaques-da-versão-260">Novidades v2.6.0</a> •
+  <a href="#-suporte-e-comunidade">Comunidade</a>
+</p>
 
 ---
 
-## 📂 Arquivos Disponíveis e Mapeamento no Inno Setup
+</div>
 
-| Arquivo | Campo no Inno Setup Wizard | Diretiva no Script `.iss` | Função no Instalador |
+## 📌 Visão Geral
+
+Este diretório contém os arquivos de documentação oficiais exigidos pelo assistente de compilação do **Inno Setup** para empacotar o executável do instalador oficial (`TruckPlay-Setup.exe`).
+
+Todos os arquivos foram redigidos com formatação compatível com caixas de texto de rolagem ANSI/UTF-8, apresentando termos de licença, apresentação do ecossistema e instruções pós-instalação para o motorista virtual.
+
+> [!IMPORTANT]
+> A partir da **Versão 2.6.0**, o TruckPlay inclui inicializador independente com **verificação em tempo real de 7 etapas**, injeção automatizada de DLLs de telemetria e login seguro via **Desktop Auth Bridge**.
+
+---
+
+## 📂 Arquivos de Documentação do Inno Setup
+
+A tabela a seguir mapeia cada arquivo de texto para a etapa visual correspondente do assistente de instalação:
+
+| Arquivo | Etapa no Wizard | Diretiva no Script `.iss` | Descrição & Finalidade |
 | :--- | :--- | :--- | :--- |
-| **[`LICENSE.txt`](./LICENSE.txt)** | **License file** | `LicenseFile=licenses\LICENSE.txt` | Contrato de Licença de Usuário Final (EULA). Apresenta os termos legais de uso, isenção da SCS Software (ETS2/ATS), política de privacidade e regras dos planos. O usuário deve aceitar para prosseguir com a instalação. |
-| **[`BEFORE_INSTALL.txt`](./BEFORE_INSTALL.txt)** | **Information file shown before installation** | `InfoBeforeFile=licenses\BEFORE_INSTALL.txt` | Guia pré-instalação exibido antes da escolha da pasta. Explica o que é o TruckPlay, Central CarPlay a 60 FPS, Copiloto AI em 49 idiomas, rádios ao vivo, como funcionam os planos e os requisitos mínimos de sistema. |
-| **[`AFTER_INSTALL.txt`](./AFTER_INSTALL.txt)** | **Information file shown after installation** | `InfoAfterFile=licenses\AFTER_INSTALL.txt` | Guia pós-instalação exibido ao concluir os arquivos. Ensina o primeiro início, o novo carregamento independente de 7 etapas, login Google seguro (Desktop Auth Bridge), tecla de atalho (`Home`) para abrir no caminhão e links do Discord. |
+| [`LICENSE.txt`](./LICENSE.txt) | **License file** | `LicenseFile=licenses\LICENSE.txt` | **Contrato de Licença de Usuário Final (EULA).** Contém termos legais, isenção da SCS Software, política de privacidade, regras de proteção de dados e diretrizes de uso do app. |
+| [`BEFORE_INSTALL.txt`](./BEFORE_INSTALL.txt) | **Information file shown before installation** | `InfoBeforeFile=licenses\BEFORE_INSTALL.txt` | **Guia Pré-Instalação.** Apresentado antes da seleção da pasta de destino. Explica o ecossistema, CarPlay 60 FPS, Copiloto AI, como obter os planos e requisitos de sistema. |
+| [`AFTER_INSTALL.txt`](./AFTER_INSTALL.txt) | **Information file shown after installation** | `InfoAfterFile=licenses\AFTER_INSTALL.txt` | **Guia Pós-Instalação.** Apresentado após a extração dos binários. Ensina o primeiro início, login com Google pelo navegador, tecla de atalho (`Home`) no jogo e suporte Discord. |
 
 ---
 
-## 🎯 Resumo das Modalidades de Planos
+## 💎 Resumo dos Planos e Acessos
 
-O ecossistema TruckPlay conta com 3 modalidades oficiais de acesso:
+O aplicativo opera conectado em tempo real com a nuvem do **Firebase Firestore**, permitindo três níveis de acesso claros e transparentes:
 
-1. **TruckPlay Free (7 Dias de Degustação):**
-   * Período de teste completo de 7 dias corridos liberado automaticamente ao criar a conta no aplicativo ou no site oficial.
-   * Acesso irrestrito a todos os recursos de CarPlay, Copiloto AI e rádios online.
-2. **TruckPlay Apoiador (Ciclo de 5 Dias por R$ 5,00 via PIX):**
-   * Contribuição voluntária da comunidade para arcar com servidores de IA e tráfego de rádio.
-   * Renovação manual facilitada de 5 em 5 dias via PIX no site oficial com aprovação imediata.
-   * Concede Selo de Apoiador Oficial no aplicativo e cargo VIP exclusivo no servidor do Discord.
-3. **Planos Comerciais & Chaves de Licença (Keys):**
-   * Licenças estendidas ou definitivas adquiridas na Loja Oficial.
-   * Ativação instantânea através de código de chave (Key) na aba "Contas" do aplicativo desktop com sincronização em nuvem pelo Firebase Firestore.
+```mermaid
+flowchart LR
+    A[Motorista] --> B{Conta Google}
+    B -->|Novo Usuário| C[🟢 TruckPlay Free<br><b>7 Dias Grátis</b>]
+    B -->|Apoio Comunitário| D[💎 TruckPlay Apoiador<br><b>R$ 5,00 / 5 Dias (PIX)</b>]
+    B -->|Licença Definitiva| E[🔑 Keys Comerciais<br><b>Mensal ou Vitalício</b>]
+```
+
+### 1. 🟢 TruckPlay Free — 7 Dias de Degustação
+* **Duração:** 7 dias corridos a partir do primeiro login.
+* **Ativação:** 100% automática ao conectar sua Conta Google no app ou site.
+* **Recursos:** Acesso livre à Central CarPlay a 60 FPS, Copiloto AI por voz em 49 idiomas e rádios ao vivo.
+* **Sem Pegadinhas:** Não requer cartão de crédito nem fidelidade.
+
+### 2. 💎 TruckPlay Apoiador — Ciclo de 5 Dias (R$ 5,00 via PIX)
+* **Duração:** 5 dias por ciclo, com renovação manual simplificada.
+* **Finalidade:** Contribuição voluntária da comunidade para custear servidores de IA neural e streams de áudio.
+* **Vantagens:** Selo Oficial de Apoiador no perfil, cargo exclusivo no Discord e suporte comunitário prioritário.
+
+### 3. 🔑 Licenças Comerciais & Chaves (Keys)
+* **Duração:** Planos mensais ou vitalícios adquiridos na Loja Oficial.
+* **Ativação:** Inserção da chave na aba "Contas" do aplicativo com validação instantânea em nuvem.
 
 ---
 
-## ⚙️ Exemplo de Configuração no Script Inno Setup (`.iss`)
+## ⚙️ Configuração no Inno Setup (`.iss`)
 
-Se você estiver editando o script de instalação manualmente no Inno Setup Compiler, declare os arquivos na seção `[Setup]`:
+Para compilar o instalador utilizando o script `.iss`, adicione as diretivas na seção `[Setup]`:
 
 ```iss
 [Setup]
 AppName=TruckPlay Desktop
 AppVersion=2.6.0
 AppPublisher=JefersonPc
+AppPublisherURL=https://truckplay.com.br
 DefaultDirName={autopf}\TruckPlay
 DefaultGroupName=TruckPlay
 OutputDir=dist
 OutputBaseFilename=TruckPlay-Setup
+SetupIconFile=..\ui\public\favicon.ico
+Compression=lzma2/ultra64
+SolidCompression=yes
 
 ; === Documentação Oficial do Instalador ===
 LicenseFile=licenses\LICENSE.txt
@@ -54,15 +97,50 @@ InfoBeforeFile=licenses\BEFORE_INSTALL.txt
 InfoAfterFile=licenses\AFTER_INSTALL.txt
 ```
 
+<details>
+<summary><b>🔍 Clique aqui para ver como preencher via assistente gráfico (Wizard)</b></summary>
+<br>
+
+1. Abra o **Inno Setup Script Wizard**.
+2. Prossiga até a tela **Application Documentation**.
+3. No campo **License file**, selecione:
+   ```text
+   C:\Users\jefer\Downloads\TruckPlay-main\licenses\LICENSE.txt
+   ```
+4. No campo **Information file shown before installation**, selecione:
+   ```text
+   C:\Users\jefer\Downloads\TruckPlay-main\licenses\BEFORE_INSTALL.txt
+   ```
+5. No campo **Information file shown after installation**, selecione:
+   ```text
+   C:\Users\jefer\Downloads\TruckPlay-main\licenses\AFTER_INSTALL.txt
+   ```
+6. Conclua o assistente e clique em **Compile** (F9).
+</details>
+
 ---
 
-## 🚀 Novidades da Versão 2.6.0
+## 🚀 Destaques da Versão 2.6.0
 
-* **Tela de Carregamento Independente em 7 Etapas:** Janela moderna separada da janela principal que valida arquivos, saves do ETS2/ATS, mapas 3D e contas antes de liberar a interface.
-* **Desktop Auth Bridge:** Login seguro com Google abrindo diretamente no navegador padrão do usuário, sem digitação de senhas no app.
-* **Injeção Automática de Plugins DLL:** Reconhecimento automático dos diretórios do jogo da Steam e instalação na pasta `bin\win_x64\plugins`.
-* **Central CarPlay 60 FPS:** Visual realista inspirado em sistemas automotivos modernos com controle via tecla de atalho personalizável (`Home`).
+> [!TIP]
+> A versão 2.6.0 foi desenvolvida com foco total em estabilidade, elegância visual e facilidade de instalação.
+
+* 🖥️ **Tela de Inicialização Independente em 7 Etapas:** Janela sem bordas antigas (`780x430`), que valida arquivos, saves, mapas 3D e contas antes de liberar a interface principal.
+* 🔐 **Desktop Auth Bridge:** Login seguro com Google abrindo no navegador padrão do motorista, transmitindo token seguro sem expor senhas.
+* 🔌 **Injeção Inteligente de DLL:** Auto-detecção de diretórios da Steam e instalação na pasta `bin\win_x64\plugins` do ETS2 e ATS.
+* 🎙️ **Copiloto TruckPlay AI Neural:** Voz natural ultra-realista que orienta você nas curvas, postos de combustível e limites de velocidade.
+* 📻 **Rádios Online ao Vivo:** Rádios brasileiras e internacionais tocando direto no painel com controle de volume.
 
 ---
 
-**© 2026 TruckPlay. Todos os direitos reservados. Desenvolvido por JefersonPc.**
+## 👥 Suporte e Comunidade
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/Discord-Comunidade_Oficial-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/truckplay)
+[![Website](https://img.shields.io/badge/Portal_Web-truckplay.com.br-00d2ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://truckplay.com.br)
+
+**Desenvolvido com dedicação por [JefersonPc](https://github.com/JefersonPc) & Comunidade TruckPlay**  
+*Euro Truck Simulator 2 e American Truck Simulator são marcas registradas da SCS Software s.r.o.*
+
+</div>
