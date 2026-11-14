@@ -3,9 +3,9 @@
 # 🚛 TruckPlay Desktop — Documentação & Licenças do Instalador
 ### *A mais completa Central Multimídia CarPlay e Copiloto AI para Euro Truck Simulator 2 e American Truck Simulator*
 
-[![Version](https://img.shields.io/badge/Versão-2.6.0-00d2ff.svg?style=for-the-badge&logo=tauri&logoColor=white)](https://truckplay.com.br)
-[![Platform](https://img.shields.io/badge/Plataforma-Windows_10_%7C_11_(64--bit)-0078d7.svg?style=for-the-badge&logo=windows&logoColor=white)](https://truckplay.com.br)
-[![Simulator](https://img.shields.io/badge/Simuladores-ETS2_%26_ATS-ff6b00.svg?style=for-the-badge&logo=steam&logoColor=white)](https://truckplay.com.br)
+[![Version](https://img.shields.io/badge/Versão-2.6.0-00d2ff.svg?style=for-the-badge&logo=tauri&logoColor=white)](https://truck-play-sites.vercel.app/)
+[![Platform](https://img.shields.io/badge/Plataforma-Windows_10_%7C_11_(64--bit)-0078d7.svg?style=for-the-badge&logo=windows&logoColor=white)](https://truck-play-sites.vercel.app/)
+[![Simulator](https://img.shields.io/badge/Simuladores-ETS2_%26_ATS-ff6b00.svg?style=for-the-badge&logo=steam&logoColor=white)](https://truck-play-sites.vercel.app/)
 [![Inno Setup](https://img.shields.io/badge/Inno_Setup-Pronto_p%2F_Build-2ea44f.svg?style=for-the-badge)](https://jrsoftware.org/isinfo.php)
 [![License](https://img.shields.io/badge/Licença-EULA_Oficial-f59e0b.svg?style=for-the-badge)](./LICENSE.txt)
 
@@ -82,7 +82,7 @@ Para compilar o instalador utilizando o script `.iss`, adicione as diretivas na 
 AppName=TruckPlay Desktop
 AppVersion=2.6.0
 AppPublisher=JefersonPc
-AppPublisherURL=https://truckplay.com.br
+AppPublisherURL=https://truck-play-sites.vercel.app/
 DefaultDirName={autopf}\TruckPlay
 DefaultGroupName=TruckPlay
 OutputDir=dist
@@ -138,7 +138,7 @@ InfoAfterFile=licenses\AFTER_INSTALL.txt
 <div align="center">
 
 [![Discord](https://img.shields.io/badge/Discord-Comunidade_Oficial-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/truckplay)
-[![Website](https://img.shields.io/badge/Portal_Web-truckplay.com.br-00d2ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://truckplay.com.br)
+[![Website](https://img.shields.io/badge/Portal_Web-truckplay.com.br-00d2ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://truck-play-sites.vercel.app/)
 
 **Desenvolvido com dedicação por [JefersonPc](https://github.com/JefersonPc) & Comunidade TruckPlay**  
 *Euro Truck Simulator 2 e American Truck Simulator são marcas registradas da SCS Software s.r.o.*
