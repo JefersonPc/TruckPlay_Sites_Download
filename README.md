@@ -3,9 +3,10 @@
 # 🚛 TruckPlay Desktop — Documentação & Licenças do Instalador
 ### *A mais completa Central Multimídia CarPlay e Copiloto AI para Euro Truck Simulator 2 e American Truck Simulator*
 
-[![Version](https://img.shields.io/badge/Versão-2.6.0-00d2ff.svg?style=for-the-badge&logo=tauri&logoColor=white)](https://truck-play-sites.vercel.app/)
-[![Platform](https://img.shields.io/badge/Plataforma-Windows_10_%7C_11_(64--bit)-0078d7.svg?style=for-the-badge&logo=windows&logoColor=white)](https://truck-play-sites.vercel.app/)
-[![Simulator](https://img.shields.io/badge/Simuladores-ETS2_%26_ATS-ff6b00.svg?style=for-the-badge&logo=steam&logoColor=white)](https://truck-play-sites.vercel.app/)
+[![Version](https://img.shields.io/badge/Versão-2.6.0-00d2ff.svg?style=for-the-badge&logo=tauri&logoColor=white)]()
+[![Platform Nosso Site](https://img.shields.io/badge/Plataforma-Windows_10_%7C_11_(64--bit)-0078d7.svg?style=for-the-badge&logo=windows&logoColor=white)](https://truck-play-sites.vercel.app/)
+[![Simulator Euro Truck Simulator 2](https://img.shields.io/badge/Simuladores-ETS2_%26_ATS-ff6b00.svg?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/)
+[![Simulator American Truck Simulator](https://img.shields.io/badge/Simuladores-ETS2_%26_ATS-ff6b00.svg?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/270880/American_Truck_Simulator/)
 [![Inno Setup](https://img.shields.io/badge/Inno_Setup-Pronto_p%2F_Build-2ea44f.svg?style=for-the-badge)](https://jrsoftware.org/isinfo.php)
 [![License](https://img.shields.io/badge/Licença-EULA_Oficial-f59e0b.svg?style=for-the-badge)](./LICENSE.txt)
 
@@ -52,13 +53,16 @@ O aplicativo opera conectado em tempo real com a nuvem do **Firebase Firestore**
 flowchart LR
     A[Motorista] --> B{Conta Google}
     B -->|Novo Usuário| C[🟢 TruckPlay Free<br><b>7 Dias Grátis</b>]
-    B -->|Apoio Comunitário| D[💎 TruckPlay Apoiador<br><b>R$ 5,00 / 5 Dias (PIX)</b>]
-    B -->|Licença Definitiva| E[🔑 Keys Comerciais<br><b>Mensal ou Vitalício</b>]
+    B -->|Pra Quem Quer Comprar| D[💎 TruckPlay Premium<br><b>R$ 15,00 / Mensal No (PIX)</b>]
+    B -->|Pra Quem Quer Comprar| D[💎 TruckPlay Lifetime<br><b>R$ 35,00 / Vitalício No (PIX)</b>]
+    B -->|Pra Quem Quer Ser Apoiador No Youtube| D[💎 TruckPlay YouTube<br><b>R$ Candidatura gratuita · Avaliação manual de 1 mês (participação mediante solicitação e aprovação administrativa com renovação a cada mês sob nova avaliação). / 1 mês</b>]
+    B -->|Pra Quem Quer Comprar| D[💎 TruckPlay Apoiador<br><b>R$ 5,00 / 5 Dias No (PIX) 5 dias (aquisição via PIX no site com renovação manual de 5 em 5 dias). Atualizado nos serviços de pagamento, aprovação de faturas, modal da loja e tela de apoio do aplicativo.</b>]
+    B -->|Pra Quem Quer Ser Booster No Discord| D[💎 TruckPlay Booster<br><b>Enquanto impulsionar o servidor · Verificação contínua automática (bot + site)</b>]
 ```
 
 ### 1. 🟢 TruckPlay Free — 7 Dias de Degustação
 * **Duração:** 7 dias corridos a partir do primeiro login.
-* **Ativação:** 100% automática ao conectar sua Conta Google no app ou site.
+* **Ativação:** 100% automática ao conectar sua Conta email/senha ou conta Google no app ou site.
 * **Recursos:** Acesso livre à Central CarPlay a 60 FPS, Copiloto AI por voz em 49 idiomas e rádios ao vivo.
 * **Sem Pegadinhas:** Não requer cartão de crédito nem fidelidade.
 
