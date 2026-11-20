@@ -17,11 +17,15 @@
 
 | Arquivo | Sistema | Tamanho | Link de Download |
 | :--- | :--- | :--- | :--- |
-| **`TruckPlay_2.6.0_x64-setup.exe`** | Windows 10 / 11 (64-bit) | ~14.5 MB | 🚀 **[Baixar Instalador Oficial](https://github.com/JefersonPc/TruckPlay_Sites_Download/releases/download/v2.6.0/TruckPlay_2.6.0_x64-setup.exe)** |
+| **`TruckPlay_2.6.0_x64-setup.exe`** | Windows 10 / 11 (64-bit) | ~123.79 MB | 🚀 **[Baixar Instalador Oficial](https://github.com/JefersonPc/TruckPlay_Sites_Download/releases/download/v2.6.0/TruckPlay_2.6.0_x64-setup.exe)** |
 
 | Arquivo | Sistema | Tamanho | Link de Download |
 | :--- | :--- | :--- | :--- |
-| **`TruckPlay_2.6.0_x64_en-US.msi`** | Windows 10 / 11 (64-bit) | ~21,7 MB | 🚀 **[Baixar Instalador Oficial](https://github.com/JefersonPc/TruckPlay_Sites_Download/releases/download/v2.6.0/TruckPlay_2.6.0_x64_en-US.msi)** |
+| **`TruckPlay_2.6.0_x64_en-US.msi`** | Windows 10 / 11 (64-bit) | ~27.41 MB | 🚀 **[Baixar Instalador Oficial](https://github.com/JefersonPc/TruckPlay_Sites_Download/releases/download/v2.6.0/TruckPlay_2.6.0_x64_en-US.msi)** |
+
+| Arquivo | Sistema | Tamanho | Link de Download |
+| :--- | :--- | :--- | :--- |
+| **`TruckPlay_Mobile_v2.6.0.apk`** | Windows 10 / 11 (64-bit) | ~45.61 MB | 🚀 **[Baixar Instalador Oficial](https://github.com/JefersonPc/TruckPlay_Sites_Download/releases/download/v2.6.0/TruckPlay_Mobile_v2.6.0.apk)** |
 
 > [!NOTE]
 > **Novo por aqui?** Todo novo motorista tem direito a **7 Dias Grátis** de teste completo ao fazer login pela primeira vez!
